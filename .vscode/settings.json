@@ -1,0 +1,6 @@
+{
+    "idf.espIdfPathWin": "C:\\Espressif\\frameworks\\esp-idf-v5.5.4-3",
+    "idf.toolsPathWin": "C:\\Espressif\\tools",
+    "idf.customExtraPaths": "",
+    "idf.pythonInstallPath": "C:\\Espressif\\tools\\idf-python\\3.11.2\\python.exe"
+}

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c//**)",
+      "Bash(where idf.py)",
+      "Bash(powershell -Command \"Get-Command idf.py -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source\")",
+      "Bash(powershell -Command \"Get-ChildItem 'C:\\\\Users\\\\purchase' -Filter 'esp-idf' -Recurse -Depth 3 -ErrorAction SilentlyContinue | Select-Object FullName\")",
+      "Bash(powershell -Command \"Get-ChildItem 'C:\\\\' -Filter 'esp-idf' -Recurse -Depth 4 -ErrorAction SilentlyContinue | Select-Object FullName\")"
+    ]
+  }
+}
